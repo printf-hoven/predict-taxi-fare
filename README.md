@@ -1,4 +1,4 @@
-# for Console App
+# for Console App referenced in the Video
 See the youtube video for Console App that was used to create the Model. For CSV file you can generate any test data yourself. If you face any problems write to me for assistance.
 
 ## Video Explanation
